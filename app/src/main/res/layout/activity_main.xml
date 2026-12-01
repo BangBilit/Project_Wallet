@@ -22,20 +22,27 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginBottom="16dp"
-        android:text="2. Master Kategori" />
+        android:text="Master Kategori" />
 
     <com.google.android.material.button.MaterialButton
         android:id="@+id/btnIncome"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginBottom="16dp"
-        android:text="3. Pemasukan (Income)" />
+        android:text="Pemasukan (Income)" />
 
     <com.google.android.material.button.MaterialButton
         android:id="@+id/btnExpense"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginBottom="16dp"
-        android:text="4. Pengeluaran (Expense)" />
+        android:text="Pengeluaran (Expense)" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnTransactions"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:text="Daftar Transaksi" />
 
 </LinearLayout>

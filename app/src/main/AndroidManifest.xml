@@ -30,6 +30,9 @@
         <activity
             android:name=".ExpenseActivity"
             android:exported="false" />
+        <activity
+            android:name=".TransactionActivity"
+            android:exported="false" />
     </application>
 
 </manifest>

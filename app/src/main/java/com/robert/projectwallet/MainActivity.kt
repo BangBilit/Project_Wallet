@@ -34,6 +34,7 @@ class MainActivity : AppCompatActivity() {
         val btnIncome = findViewById<Button>(R.id.btnIncome)
         val btnExpense = findViewById<Button>(R.id.btnExpense)
         val btnTransactions = findViewById<Button>(R.id.btnTransactions)
+        val btnReport = findViewById<Button>(R.id.btnReport)
 
         btnCategory.setOnClickListener {
             startActivity(Intent(this, CategoryActivity::class.java))
@@ -49,6 +50,10 @@ class MainActivity : AppCompatActivity() {
 
         btnTransactions.setOnClickListener {
             startActivity(Intent(this, TransactionActivity::class.java))
+        }
+
+        btnReport.setOnClickListener {
+            startActivity(Intent(this, ReportActivity::class.java))
         }
     }
 
